@@ -1,11 +1,10 @@
-package com.pali.palix.ui.theme
-
 import androidx.compose.ui.graphics.Color
 
-val Purple80 = Color(0xFFD0BCFF)
-val PurpleGrey80 = Color(0xFFCCC2DC)
-val Pink80 = Color(0xFFEFB8C8)
+val Pink = Color(0xFFFF8DA1)
+val Peach = Color(0xFFFFC2BA)
+val LightPink = Color(0xFFFF9CE9)
+val Purple = Color(0xFFAD56C4)
 
-val Purple40 = Color(0xFF6650a4)
-val PurpleGrey40 = Color(0xFF625b71)
-val Pink40 = Color(0xFF7D5260)
+val BackgroundPink = Color(0xFFFFF7F8)
+val LightPeach = Color(0xFFFFF0ED)
+val DarkPlum = Color(0xFF352536)
