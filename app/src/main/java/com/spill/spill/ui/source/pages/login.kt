@@ -27,30 +27,7 @@ fun Login(navController: NavController) {
 
         Spacer(modifier = Modifier.height(20.dp))
 
-        ExportLogoButton()
     }
 }
 
-@Composable
-fun ExportLogoButton() {
 
-    val context = LocalContext.current
-
-    Button(
-        onClick = {
-
-            val saved = exportSpillLogo(context)
-
-            android.widget.Toast.makeText(
-                context,
-                if (saved)
-                    "SPILL logo saved to Pictures/Spill!"
-                else
-                    "Failed to save logo",
-                android.widget.Toast.LENGTH_LONG
-            ).show()
-        }
-    ) {
-        Text("Export Spill Logo")
-    }
-}
