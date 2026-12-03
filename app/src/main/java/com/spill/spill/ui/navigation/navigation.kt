@@ -6,6 +6,7 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import com.spill.spill.ui.source.Login
 import com.spill.spill.ui.source.pages.OnboardingScreen
+import com.spill.spill.ui.source.pages.OnboardingScreen2
 import com.spill.spill.ui.source.pages.Splashscreen
 
 @Composable
@@ -13,6 +14,7 @@ fun PalixNavigation(navController: NavHostController) {
     NavHost(navController = navController, startDestination = "Splashscreen") {
         composable("Splashscreen") { Splashscreen(navController) }
         composable("onboardingscreen") { OnboardingScreen(navController) }
+        composable("onboardingscreen2"){ OnboardingScreen2(navController) }
         composable("login") { Login(navController) }
     }
 }

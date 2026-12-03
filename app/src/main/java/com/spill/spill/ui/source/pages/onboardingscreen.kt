@@ -114,7 +114,7 @@ fun OnboardingScreen(navController: NavController) {
         // Get Started Button
         Button(
             onClick = {
-                navController.navigate("login")
+                navController.navigate("onboardingscreen2")
             },
             modifier = Modifier
                 .fillMaxWidth()
@@ -126,7 +126,7 @@ fun OnboardingScreen(navController: NavController) {
             )
         ) {
             Text(
-                text = "Get Started",
+                text = "Next",
                 style = MaterialTheme.typography.titleMedium,
                 fontWeight = FontWeight.SemiBold
             )
