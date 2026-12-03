@@ -4,7 +4,7 @@ import androidx.compose.runtime.Composable
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
-import com.spill.spill.ui.source.Login
+import com.spill.spill.ui.source.pages.Login
 import com.spill.spill.ui.source.pages.OnboardingScreen
 import com.spill.spill.ui.source.pages.OnboardingScreen2
 import com.spill.spill.ui.source.pages.Splashscreen

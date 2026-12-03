@@ -114,7 +114,7 @@ fun OnboardingScreen(navController: NavController) {
         // Get Started Button
         Button(
             onClick = {
-                navController.navigate("onboardingscreen2")
+                navController.navigate("OnboardingScreen2")
             },
             modifier = Modifier
                 .fillMaxWidth()

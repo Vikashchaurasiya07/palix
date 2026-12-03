@@ -2,7 +2,6 @@ package com.spill.spill.ui.source.pages
 
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.size
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
@@ -21,7 +20,6 @@ fun Spill(modifier: Modifier = Modifier) {
     Canvas(
         modifier = modifier
             .padding(12.dp)
-            .size(300.dp)
     ) {
 
         val bubbleColor = Color(0xFFFFC2BA)
