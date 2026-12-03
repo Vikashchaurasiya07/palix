@@ -4,13 +4,15 @@ plugins {
 }
 
 android {
-    namespace = "com.pali.palix"
+    namespace = "com.spill.spill"
     compileSdk {
-        version = release(37)
+        version = release(37){
+            minorApiLevel = 2
+        }
     }
 
     defaultConfig {
-        applicationId = "com.pali.palix"
+        applicationId = "com.spill.spill"
         minSdk = 24
         targetSdk = 37
         versionCode = 1
@@ -39,6 +41,7 @@ android {
 dependencies {
     implementation(platform(libs.androidx.compose.bom))
     implementation(libs.androidx.activity.compose)
+    implementation(libs.androidx.compose.foundation.layout)
     implementation(libs.androidx.compose.material3)
     implementation(libs.androidx.compose.ui)
     implementation(libs.androidx.compose.ui.graphics)

@@ -1,12 +1,5 @@
-package com.pali.palix.ui.theme
+package com.spill.spill.ui.theme
 
-import BackgroundPink
-import DarkPlum
-import LightPeach
-import LightPink
-import Peach
-import Pink
-import Purple
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme
@@ -17,9 +10,7 @@ import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
 
-
 private val DarkColorScheme = darkColorScheme(
-
     primary = Color(0xFFC477D5),
     onPrimary = Color(0xFF1D1520),
 
@@ -42,7 +33,6 @@ private val DarkColorScheme = darkColorScheme(
 )
 
 private val LightColorScheme = lightColorScheme(
-
     primary = Purple,
     onPrimary = Color.White,
 
@@ -72,7 +62,6 @@ fun PalixTheme(
 ) {
 
     val colorScheme = when {
-
         dynamicColor && Build.VERSION.SDK_INT >= Build.VERSION_CODES.S -> {
             val context = androidx.compose.ui.platform.LocalContext.current
 

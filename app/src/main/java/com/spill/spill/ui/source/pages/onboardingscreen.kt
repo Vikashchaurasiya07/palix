@@ -1,6 +1,6 @@
+package com.spill.spill.ui.source.pages
 
-package com.pali.palix.ui.source.pages
-
+import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.CircleShape
@@ -10,80 +10,61 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.navigation.NavController
 
 @Composable
-fun onboardingscreen(navController: NavController) {
+fun OnboardingScreen(navController: NavController) {
 
     val colors = MaterialTheme.colorScheme
+    val context = LocalContext.current
+
+    BackHandler {
+        // Exit the app
+        (context as? android.app.Activity)?.finish()
+    }
 
     Column(
         modifier = Modifier
             .fillMaxSize()
             .background(colors.background)
-            .padding(24.dp),
+            .systemBarsPadding()
+            .padding(horizontal = 24.dp, vertical = 12.dp),
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
 
         // App Name
-        Spacer(modifier = Modifier.height(20.dp))
-
         Text(
-            text = "PALIX",
+            text = "SPILL",
             style = MaterialTheme.typography.headlineMedium,
             fontWeight = FontWeight.Bold,
             color = colors.primary
         )
 
-        Spacer(modifier = Modifier.height(40.dp))
+        Spacer(modifier = Modifier.weight(0.6f))
 
-        // Illustration Area
+        // logo
         Box(
             modifier = Modifier
                 .fillMaxWidth()
-                .weight(1f)
-                .clip(RoundedCornerShape(32.dp))
-                .background(colors.surfaceVariant),
+                .weight(3f),
             contentAlignment = Alignment.Center
         ) {
-
-            Column(
-                horizontalAlignment = Alignment.CenterHorizontally
-            ) {
-
-                Box(
-                    modifier = Modifier
-                        .size(150.dp)
-                        .clip(CircleShape)
-                        .background(colors.tertiary),
-                    contentAlignment = Alignment.Center
-                ) {
-                    Text(
-                        text = "P",
-                        style = MaterialTheme.typography.displayLarge,
-                        color = colors.onTertiary,
-                        fontWeight = FontWeight.Bold
-                    )
-                }
-
-                Spacer(modifier = Modifier.height(20.dp))
-
-                Text(
-                    text = "Your journey starts here",
-                    style = MaterialTheme.typography.titleMedium,
-                    color = colors.onSurfaceVariant
-                )
-            }
+            Spill(
+                modifier = Modifier
+                    .fillMaxHeight()
+                    .aspectRatio(1f)
+            )
         }
 
-        Spacer(modifier = Modifier.height(32.dp))
+        Spacer(modifier = Modifier.height(12.dp))
 
         // Heading
         Text(
-            text = "Welcome to Palix!",
+            text = "Welcome to Spill!",
             style = MaterialTheme.typography.headlineMedium,
             fontWeight = FontWeight.Bold,
             color = colors.onBackground,
@@ -94,14 +75,13 @@ fun onboardingscreen(navController: NavController) {
 
         // Description
         Text(
-            text = "Discover a new experience with Palix. " +
-                    "Everything you need, all in one place.",
+            text = "Your office. Your secrets. Your tea",
             style = MaterialTheme.typography.bodyLarge,
             color = colors.onSurfaceVariant,
             textAlign = TextAlign.Center
         )
 
-        Spacer(modifier = Modifier.height(24.dp))
+        Spacer(modifier = Modifier.weight(0.6f))
 
         // Page Indicator
         Row(
@@ -129,7 +109,7 @@ fun onboardingscreen(navController: NavController) {
             }
         }
 
-        Spacer(modifier = Modifier.height(28.dp))
+        Spacer(modifier = Modifier.height(20.dp))
 
         // Get Started Button
         Button(
@@ -152,8 +132,6 @@ fun onboardingscreen(navController: NavController) {
             )
         }
 
-        Spacer(modifier = Modifier.height(12.dp))
-
         // Skip Button
         TextButton(
             onClick = {
@@ -165,7 +143,6 @@ fun onboardingscreen(navController: NavController) {
                 color = colors.primary
             )
         }
-
-        Spacer(modifier = Modifier.height(8.dp))
     }
 }
+
