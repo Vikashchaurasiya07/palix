@@ -103,17 +103,6 @@ fun OnboardingScreen(navController: NavController) {
             )
         }
 
-        // Skip Button
-        TextButton(
-            onClick = {
-                navController.navigate("login")
-            }
-        ) {
-            Text(
-                text = "Skip",
-                color = colors.primary
-            )
-        }
     }
 }
 

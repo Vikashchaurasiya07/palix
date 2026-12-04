@@ -15,7 +15,6 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Button
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -80,7 +79,7 @@ fun OnboardingScreen2(navController: NavController){
 
         Button(
             onClick = {
-                navController.navigate("OnboardingScreen")
+                navController.navigate("OnboardingScreen3")
             },
             modifier = Modifier
                 .fillMaxWidth()
@@ -89,16 +88,6 @@ fun OnboardingScreen2(navController: NavController){
         ) {
             Text("Next")
         }
-
-// Skip Button
-        TextButton(
-            onClick = {
-                navController.navigate("login")
-            }
-        ) {
-            Text("Skip")
-        }
-
 
     }
 
