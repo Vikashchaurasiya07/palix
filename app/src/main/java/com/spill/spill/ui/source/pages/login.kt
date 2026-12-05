@@ -22,6 +22,8 @@ import androidx.compose.material.icons.filled.Visibility
 import androidx.compose.material.icons.filled.VisibilityOff
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.VisualTransformation
+import androidx.compose.ui.tooling.preview.Preview
+import androidx.navigation.compose.rememberNavController
 
 
 @Composable
@@ -129,8 +131,41 @@ fun Login(navController: NavController) {
             )
         )
 
+        Spacer(modifier = Modifier.height(25.dp))
+
+        Button (
+            onClick ={
+                navController.navigate("OnboardingScreen2")
+            },
+            modifier = Modifier
+                .fillMaxWidth()
+                .height(46.dp)
+                .offset(y = (-180).dp),
+            shape = RoundedCornerShape(16.dp),
+            colors = ButtonDefaults.buttonColors(
+                containerColor = colors.primary
+            )
+        )
+
+        {
+            Text (
+                text = "Log in",
+                style = MaterialTheme.typography.titleMedium,
+                fontWeight = FontWeight.SemiBold
+            )
+
+        }
+
+
+
 
     }
+}
+
+@Preview(showBackground = true)
+@Composable
+fun LoginPreview(){
+    Login(navController = rememberNavController())
 }
 
 
