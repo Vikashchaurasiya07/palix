@@ -33,6 +33,7 @@ fun SignUp(navController: NavController){
 
     val colors = MaterialTheme.colorScheme
     var firstname by remember {mutableStateOf("")}
+    var lastname by remember { mutableStateOf("") }
 
     Column(
         modifier = Modifier
@@ -59,6 +60,16 @@ fun SignUp(navController: NavController){
             value = firstname,
             onValueChange = { firstname = it },
             label = { Text("First Name") },
+            modifier = Modifier.fillMaxWidth(),
+            shape = RoundedCornerShape(16.dp)
+        )
+
+        Spacer(modifier = Modifier.height(50.dp))
+
+        OutlinedTextField(
+            value = lastname,
+            onValueChange = { lastname = it },
+            label = { Text("Last Name") },
             modifier = Modifier.fillMaxWidth(),
             shape = RoundedCornerShape(16.dp)
         )
