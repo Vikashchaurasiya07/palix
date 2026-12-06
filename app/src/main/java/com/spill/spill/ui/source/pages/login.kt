@@ -100,7 +100,7 @@ fun Login(navController: NavController) {
 
         Button(
             onClick = {
-                navController.navigate("OnboardingScreen2")
+                navController.navigate("Dashboard")
             },
             modifier = Modifier
                 .fillMaxWidth()
@@ -127,7 +127,7 @@ fun Login(navController: NavController) {
 
         Button(
             onClick = {
-                navController.navigate("OnboardingScreen")
+                navController.navigate("SignUp")
             },
             shape = RoundedCornerShape(16.dp),
             border = BorderStroke(
